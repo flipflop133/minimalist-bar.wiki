@@ -1,3 +1,4 @@
+By default, the bar will try to read the config file here, you can also pass the `--config` argument to specify another path.
 # Modules
 ## Battery Module
 The battery module displays the current level of battery as well as a corresponding icon. It is configured with the following options:
